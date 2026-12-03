@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: risk-analyzer-dashboard
+  labels:
+    app: risk-analyzer
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: risk-analyzer
+  template:
+    metadata:
+      labels:
+        app: risk-analyzer
+    spec:
+      containers:
+      - name: risk-analyzer
+        image: risk-analyzer:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8501
+        env:
+        - name: GEMINI_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: risk-analyzer-secrets
+              key: gemini-api-key
+              optional: true
+        resources:
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+          requests:
+            cpu: "250m"
+            memory: "256Mi"

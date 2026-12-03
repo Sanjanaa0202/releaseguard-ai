@@ -1,0 +1,33 @@
+{
+  "release_id": "v2.3.9",
+  "repository": "analytics-service",
+  "author": "alex.dev@enterprise.com",
+  "branch": "fix/typo-and-logging",
+  "files_modified": 3,
+  "lines_added": 24,
+  "lines_deleted": 12,
+  "commit_count": 1,
+  "changed_modules": ["utils", "logging"],
+  "test_coverage_pct": 92.5,
+  "previous_test_coverage_pct": 92.0,
+  "total_tests": 150,
+  "failed_tests": 0,
+  "flaky_tests": 0,
+  "failed_test_names": [],
+  "security": {
+    "critical_cves": 0,
+    "high_cves": 0,
+    "medium_cves": 0,
+    "low_cves": 1,
+    "trivy_issues_count": 1
+  },
+  "code_quality": {
+    "sonarqube_bugs": 0,
+    "sonarqube_vulnerabilities": 0,
+    "code_smells": 2,
+    "duplicated_lines_density": 0.5
+  },
+  "historical_deployment_success_rate": 98.0,
+  "recent_failed_deployments_count": 0,
+  "similar_release_failures": 0
+}

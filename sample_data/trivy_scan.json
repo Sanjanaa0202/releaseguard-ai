@@ -1,0 +1,25 @@
+{
+  "SchemaVersion": 2,
+  "Results": [
+    {
+      "Target": "checkout-service:v2.4.1 (debian 11.6)",
+      "Class": "os-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-38408",
+          "PkgName": "openssh-client",
+          "InstalledVersion": "1:8.4p1-5+deb11u1",
+          "Severity": "CRITICAL",
+          "Title": "OpenSSH PKCS#11 provider remote code execution"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-28322",
+          "PkgName": "curl",
+          "InstalledVersion": "7.74.0-1.3+deb11u7",
+          "Severity": "HIGH",
+          "Title": "curl wild card matching error"
+        }
+      ]
+    }
+  ]
+}

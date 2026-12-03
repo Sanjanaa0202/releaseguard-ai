@@ -1,0 +1,21 @@
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-v"
+testpaths = [
+    "tests",
+]
+pythonpath = [
+    ".",
+    "app"
+]
+
+[tool.pyright]
+include = ["app", "tests", "cli.py", "run.py"]
+extraPaths = [
+    ".",
+    "app",
+    "C:/Users/Sanjanaa/AppData/Roaming/Python/Python313/site-packages"
+]
+executionEnvironments = [
+  { root = "." }
+]

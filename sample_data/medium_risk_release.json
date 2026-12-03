@@ -1,0 +1,33 @@
+{
+  "release_id": "v2.4.0-rc1",
+  "repository": "user-service",
+  "author": "sarah.dev@enterprise.com",
+  "branch": "feature/user-profile-v2",
+  "files_modified": 14,
+  "lines_added": 280,
+  "lines_deleted": 95,
+  "commit_count": 4,
+  "changed_modules": ["user", "notifications"],
+  "test_coverage_pct": 74.0,
+  "previous_test_coverage_pct": 76.5,
+  "total_tests": 85,
+  "failed_tests": 0,
+  "flaky_tests": 1,
+  "failed_test_names": [],
+  "security": {
+    "critical_cves": 0,
+    "high_cves": 1,
+    "medium_cves": 3,
+    "low_cves": 2,
+    "trivy_issues_count": 6
+  },
+  "code_quality": {
+    "sonarqube_bugs": 1,
+    "sonarqube_vulnerabilities": 0,
+    "code_smells": 12,
+    "duplicated_lines_density": 2.1
+  },
+  "historical_deployment_success_rate": 88.0,
+  "recent_failed_deployments_count": 0,
+  "similar_release_failures": 0
+}

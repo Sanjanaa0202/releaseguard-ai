@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  risk-analyzer-dashboard:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: risk_analyzer_dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - RISK_ANALYZER_DB=/app/release_history.db
+    volumes:
+      - risk_data:/app/data
+
+volumes:
+  risk_data:

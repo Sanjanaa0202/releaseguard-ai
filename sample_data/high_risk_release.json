@@ -1,0 +1,39 @@
+{
+  "release_id": "v2.4.1",
+  "repository": "checkout-service",
+  "author": "john.dev@enterprise.com",
+  "branch": "feature/payment-v2",
+  "files_modified": 39,
+  "lines_added": 1450,
+  "lines_deleted": 620,
+  "commit_count": 15,
+  "changed_modules": ["auth", "payment", "billing"],
+  "test_coverage_pct": 61.0,
+  "previous_test_coverage_pct": 78.0,
+  "total_tests": 120,
+  "failed_tests": 5,
+  "flaky_tests": 2,
+  "failed_test_names": [
+    "test_payment_gateway_timeout",
+    "test_auth_token_refresh",
+    "test_billing_invoice_calculation",
+    "test_stripe_webhook_signature",
+    "test_user_session_expiry"
+  ],
+  "security": {
+    "critical_cves": 1,
+    "high_cves": 4,
+    "medium_cves": 12,
+    "low_cves": 8,
+    "trivy_issues_count": 25
+  },
+  "code_quality": {
+    "sonarqube_bugs": 3,
+    "sonarqube_vulnerabilities": 2,
+    "code_smells": 42,
+    "duplicated_lines_density": 8.5
+  },
+  "historical_deployment_success_rate": 65.0,
+  "recent_failed_deployments_count": 2,
+  "similar_release_failures": 2
+}

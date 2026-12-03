@@ -1,0 +1,26 @@
+{
+  "total": 47,
+  "issues": [
+    {
+      "key": "AX12345",
+      "rule": "python:S100",
+      "severity": "CRITICAL",
+      "component": "checkout-service:app/auth/jwt.py",
+      "line": 45,
+      "message": "Use of hardcoded encryption salt",
+      "type": "VULNERABILITY"
+    },
+    {
+      "key": "AX12346",
+      "rule": "python:S2259",
+      "severity": "MAJOR",
+      "component": "checkout-service:app/payment/stripe.py",
+      "line": 112,
+      "message": "Possible NullPointerException / None reference",
+      "type": "BUG"
+    }
+  ],
+  "metrics": {
+    "duplicated_lines_density": 8.5
+  }
+}
